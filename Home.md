@@ -33,12 +33,11 @@ I also recommend you to install `php-cli`. This enable to use [interactive shell
 $ sudo apt-get install php5-cli php5-readline
 ```
 
-After installation, type bellow commands in shell.
+After install above packages and move to the cloned directory, type bellow commands in shell.
 
-1. Move to the cloned directory.
-2. `$ php -a`
-3. `php> require 'php-utils.php';`
-4. `php> echoln(is_odd(1) ? 'true' : 'false'); // output "true" with line break!`
+1. `$ php -a`
+2. `php> require 'php-utils.php';`
+3. `php> echoln(is_odd(1) ? 'true' : 'false'); // output "true" with line break!`
 
 ### You got ready to use *php-utils*!
 If you want to know each function, see below pages.
