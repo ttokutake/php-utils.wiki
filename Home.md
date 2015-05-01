@@ -43,6 +43,7 @@ After install above packages and move to the cloned directory, type bellow comma
 If you want to know each function, see below pages.
 - error.inc (Under construction)
 - string.inc (Under construction)
-- debug.inc (Under construction
+- debug.inc (Under construction)
+- general.inc (Under construction)
 - array.inc (Under construction)
 - array_of_array.inc (Under construction)
