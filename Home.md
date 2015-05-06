@@ -5,6 +5,7 @@ Did you have disatisfactions for PHP standard functions?
 ## Walk Through
 
 - `lib` directory include the categorized library files.
+  - `cover.inc`
   - `error.inc`
   - `string.inc`
   - `debug.inc`
