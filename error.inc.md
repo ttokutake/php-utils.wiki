@@ -98,22 +98,34 @@ function set_error_report($exclude_notice = false)
 ### ensure_non_null
 
 `ensure_non_null(mixed &$var, string $subject)`
+* Throw `DomainException` with the error message which has `$subject` as its subject if `$var` is `null`.
+* Example: see [ensure_bool](#ensure_bool).
 
 ### ensure_non_empty
 
 `ensure_non_empty(mixed &$var, string $subject)`
+* `empty` version of [ensure_non_null](#ensure_non_null)
 
 ### ensure_positive_int
 
 `ensure_positive_int(mixed &$var, string $subject)`
+* Throw `DomainException` with the error message which has `$subject` as its subject if `$var` is not `int` or non-positive `int`.
+* Example: see [ensure_bool](#ensure_bool).
 
 ### ensure_non_negative_int
 
 `ensure_non_negative_int(mixed &$var, string $subject)`
+* **non-negative** version of [ensure_positive](#ensure_positive)
 
 ### ensure_in_array
 
 `ensure_in_array(mixed &$var, array &$white_list, string $subject)`
+* Throw `DomainException` with the error message which has `$subject` as its subject if `$var` is not in `$white_list`.
+* Example:
+```php
+$valid_choice = ['Windows 8.1', 'Windows 8', 'Windows 7'];
+ensure_in_array($_POST['choice'], $valid_choice, 'The choice of Windows version');
+```
 
 ### ensure_not_in_array
 
