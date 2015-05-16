@@ -13,6 +13,9 @@
 * [ensure_non_empty(mixed &$var, string $subject)](#ensure_non_empty)
 * [ensure_positive_int(mixed &$var, string $subject)](#ensure_positive_int)
 * [ensure_non_negative_int(mixed &$var, string $subject)](#ensure_non_negative_int)
+* [ensure_in_array(mixed &$var, array &$white_list, string $subject)](#ensure_in_array)
+* [ensure_not_in_array(mixed &$var, array &$black_list, string $subject)](#ensure_not_in_array)
+* [ensure_instance_of(mixed &$var, string $subject, string ...$classes)](#ensure_instance_of)
 
 ### ensure
 
@@ -43,3 +46,9 @@
 ### ensure_positive_int
 
 ### ensure_non_negative_int
+
+### ensure_in_array
+
+### ensure_not_in_array
+
+### ensure_instance_of
