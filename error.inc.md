@@ -19,6 +19,8 @@
 * [ensure_not_in_array](#ensure_not_in_array)
 * [ensure_instance_of](#ensure_instance_of)
 
+## Detail
+
 ### ensure
 
 `ensure(bool $bool, string $message)`
