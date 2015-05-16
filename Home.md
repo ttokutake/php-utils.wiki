@@ -29,7 +29,7 @@ After installation, type bellow commands in shell.
 (If you want to try each test separately, specify each file like `$ phpunit test/ErrorTest.php`.)
 
 ### Try to use *php-utils* by interactive shell
-I also recommend you to install `php-cli`. This enable to use [interactive shell](http://php.net/manual/en/features.commandline.interactive.php) mode.
+I also recommend you to install **php-cli**. This enable to use [interactive shell](http://php.net/manual/en/features.commandline.interactive.php) mode.
 ```sh
 $ sudo apt-get install php5-cli php5-readline
 ```
