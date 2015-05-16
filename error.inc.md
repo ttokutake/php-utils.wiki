@@ -19,24 +19,23 @@
 
 ### ensure
 
-ensure(bool $bool, string $message)
-
-Example
+`ensure(bool $bool, string $message)`
+* Throw the `LogicException` with `$message` if `$bool` is `false`.
+* Example:
 ```php
-function concatenate($former, $latter)
+function concatenate($key, $value)
 {
-   ensure(is_int($former) || is_string($former), '$former must be "int" or "string"');
-   ensure(is_int($latter) || is_string($latter), '$latter must be "int" or "string"');
+   ensure(is_int($former) || is_string($latter), '$former must be "int" or "string"');
 
-   return $former . $latter;
+   return "$key => " . (is_scalar($value) ? $latter : gettype($latter));
 }
 ```
 
 ### plague
 
-plague(string $message)
-
-Example
+`plague(string $message)`
+* Throw the `RuntimeException` with `$message`.
+* Example:
 ```php
 $file    = 'example.txt';
 $handler = fopen($file, 'r') or plague("\"$file\" probably doesn't exist!");
