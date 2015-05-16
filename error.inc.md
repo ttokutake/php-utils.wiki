@@ -1,3 +1,5 @@
+## Index
+
 * [ensure](#ensure)
 * [plague](#plague)
 * [ensure_bool](#ensure_bool)
