@@ -4,6 +4,8 @@ Did you have disatisfactions for PHP standard functions?
 
 ## Walk Through
 
+### File's constitution
+
 - `lib` directory include the categorized library files.
   - `cover.inc`
   - `error.inc`
