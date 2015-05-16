@@ -26,7 +26,7 @@ After installation, type bellow commands in shell.
 1. `$ git clone https://github.com/ttokutake/php-utils.git`
 2. `$ cd php-utils`
 3. `$ phpunit test`
-(If you want to try each test separately, specify each file like `$ phpunit test/error.inc`.)
+(If you want to try each test separately, specify each file like `$ phpunit test/ErrorTest.php`.)
 
 ### Try to use *php-utils* by interactive shell
 I also recommend you to install `php-cli`. This enable to use [interactive shell](http://php.net/manual/en/features.commandline.interactive.php) mode.
