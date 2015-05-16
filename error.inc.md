@@ -1,2 +1,6 @@
-* `ensure(boolean $bool, string $message)`
-* `plague(string $message)`
+* [ensure](#ensure)
+* [plague](#plague)
+
+### ensure
+
+### plague
