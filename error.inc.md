@@ -123,13 +123,19 @@ function set_error_report($exclude_notice = false)
 * Throw `DomainException` with the error message which has `$subject` as its subject if `$var` is not in `$white_list`.
 * Example:
 ```php
-$valid_choice = ['Windows 8.1', 'Windows 8', 'Windows 7'];
-ensure_in_array($_POST['choice'], $valid_choice, 'The choice of Windows version');
+$valid_choices = ['Windows 8.1', 'Windows 8', 'Windows 7'];
+ensure_in_array($_POST['choice'], $valid_choices, 'The choice of Windows version');
 ```
 
 ### ensure_not_in_array
 
 `ensure_not_in_array(mixed &$var, array &$black_list, string $subject)`
+* Throw `DomainException` with the error message which has `$subject` as its subject if `$var` is in `$black_list`.
+* Example:
+```php
+$invalid_emails = ['example@gmail.com', 'example@yahoo.co.jp', 'example@outlook.com'];
+ensure_not_in_array($_POST['email'], $invlid_emails, 'The email');
+```
 
 ### ensure_instance_of
 
