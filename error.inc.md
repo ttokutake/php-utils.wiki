@@ -151,6 +151,6 @@ function echo_error_message($e)
 {
    ensure_instance_of($e, 'The first argument', 'LogicException', 'RuntimeException');
 
-   echo $e->getMessage() . PHP_EOL;
+   echo $e->getMessage(), PHP_EOL;
 }
 ```
