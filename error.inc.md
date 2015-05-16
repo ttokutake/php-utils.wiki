@@ -144,3 +144,13 @@ ensure_not_in_array($_POST['email'], $invlid_emails, 'The email');
 ### ensure_instance_of
 
 `ensure_instance_of(mixed &$var, string $subject, string ...$classes)`
+* Throw `DomainException` with the error message which has `$subject` as its subject if `$var` is not any object of `$classes`.
+* Example:
+```php
+function echo_error_message($e)
+{
+   ensure_instance_of($e, 'The first argument', 'LogicException', 'RuntimeException');
+
+   echo $e->getMessage() . PHP_EOL;
+}
+```
