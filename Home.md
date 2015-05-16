@@ -18,7 +18,7 @@ Did you have disatisfactions for PHP standard functions?
 - `php-utils.php` read above all libraries.
 
 ### Try tests
-You need to install [PHP](http://php.net/manual/en/install.php) and [PHPUnit](https://phpunit.de/getting-started.html) in advance.
+You need to install [PHP](http://php.net/manual/en/install.php) and [PHPUnit](https://phpunit.de/getting-started.html) in advance.<br />
 Notice that *php-utils* suppose to be used for PHP 5.3 or higher.
 
 I actually installed them by `$ sudo apt-get install php5 phpunit` in [Linux Mint 17.1](http://linuxmint.com/).
@@ -27,7 +27,7 @@ After installation, type bellow commands in shell.
 
 1. `$ git clone https://github.com/ttokutake/php-utils.git`
 2. `$ cd php-utils`
-3. `$ phpunit test`
+3. `$ phpunit test`<br />
 (If you want to try each test separately, specify each file like `$ phpunit test/ErrorTest.php`.)
 
 ### Try to use *php-utils* by interactive shell
