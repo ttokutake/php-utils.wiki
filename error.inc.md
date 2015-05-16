@@ -1,23 +1,25 @@
-* [ensure(bool $bool, string $message)](#ensure)
-* [plague(string $message)](#plague)
-* [ensure_bool(mixed &$var, string $subject)](#ensure_bool)
-* [ensure_int(mixed &$var, string $subject)](#ensure_int)
-* [ensure_float(mixed &$var, string $subject)](#ensure_float)
-* [ensure_numeric(mixed &$var, string $subject)](#ensure_numeric)
-* [ensure_string(mixed &$var, string $subject)](#ensure_string)
-* [ensure_scalar(mixed &$var, string $subject)](#ensure_scalar)
-* [ensure_resource(mixed &$var, string $subject)](#ensure_resource)
-* [ensure_array(mixed &$var, string $subject)](#ensure_array)
-* [ensure_callable(mixed &$var, string $subject)](#ensure_callable)
-* [ensure_non_null(mixed &$var, string $subject)](#ensure_non_null)
-* [ensure_non_empty(mixed &$var, string $subject)](#ensure_non_empty)
-* [ensure_positive_int(mixed &$var, string $subject)](#ensure_positive_int)
-* [ensure_non_negative_int(mixed &$var, string $subject)](#ensure_non_negative_int)
-* [ensure_in_array(mixed &$var, array &$white_list, string $subject)](#ensure_in_array)
-* [ensure_not_in_array(mixed &$var, array &$black_list, string $subject)](#ensure_not_in_array)
-* [ensure_instance_of(mixed &$var, string $subject, string ...$classes)](#ensure_instance_of)
+* [ensure](#ensure)
+* [plague](#plague)
+* [ensure_bool](#ensure_bool)
+* [ensure_int](#ensure_int)
+* [ensure_float](#ensure_float)
+* [ensure_numeric](#ensure_numeric)
+* [ensure_string](#ensure_string)
+* [ensure_scalar](#ensure_scalar)
+* [ensure_resource](#ensure_resource)
+* [ensure_array](#ensure_array)
+* [ensure_callable](#ensure_callable)
+* [ensure_non_null](#ensure_non_null)
+* [ensure_non_empty](#ensure_non_empty)
+* [ensure_positive_int](#ensure_positive_int)
+* [ensure_non_negative_int](#ensure_non_negative_int)
+* [ensure_in_array](#ensure_in_array)
+* [ensure_not_in_array](#ensure_not_in_array)
+* [ensure_instance_of](#ensure_instance_of)
 
 ### ensure
+
+ensure(bool $bool, string $message)
 
 Example
 ```php
@@ -32,6 +34,8 @@ function concatenate($former, $latter)
 
 ### plague
 
+plague(string $message)
+
 Example
 ```php
 $file    = 'example.txt';
@@ -40,32 +44,64 @@ $handler = fopen($file, 'r') or plague("\"$file\" probably doesn't exist!");
 
 ### ensure_bool
 
+ensure_bool(mixed &$var, string $subject)
+
 ### ensure_int
+
+ensure_int(mixed &$var, string $subject)
 
 ### ensure_float
 
+ensure_float(mixed &$var, string $subject)
+
 ### ensure_numeric
+
+ensure_numeric(mixed &$var, string $subject)
 
 ### ensure_string
 
+ensure_string(mixed &$var, string $subject)
+
 ### ensure_scalar
+
+ensure_scalar(mixed &$var, string $subject)
 
 ### ensure_resource
 
+ensure_resource(mixed &$var, string $subject)
+
 ### ensure_array
+
+ensure_array(mixed &$var, string $subject)
 
 ### ensure_callable
 
+ensure_callable(mixed &$var, string $subject)
+
 ### ensure_non_null
+
+ensure_non_null(mixed &$var, string $subject)
 
 ### ensure_non_empty
 
+ensure_non_empty(mixed &$var, string $subject)
+
 ### ensure_positive_int
+
+ensure_positive_int(mixed &$var, string $subject)
 
 ### ensure_non_negative_int
 
+ensure_non_negative_int(mixed &$var, string $subject)
+
 ### ensure_in_array
+
+ensure_in_array(mixed &$var, array &$white_list, string $subject)
 
 ### ensure_not_in_array
 
+ensure_not_in_array(mixed &$var, array &$black_list, string $subject)
+
 ### ensure_instance_of
+
+ensure_instance_of(mixed &$var, string $subject, string ...$classes)
