@@ -34,8 +34,8 @@ function concatenate($former, $latter)
 
 Example
 ```php
-$file = 'example.txt';
-$resource = fopen($file, 'r') or plague("Fialed to open the file! [file name: $file]");
+$file    = 'example.txt';
+$handler = fopen($file, 'r') or plague("\"$file\" probably doesn't exist!");
 ```
 
 ### ensure_bool
