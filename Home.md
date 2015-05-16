@@ -35,10 +35,12 @@ $ sudo apt-get install php5-cli php5-readline
 ```
 
 After install above packages and move to the cloned directory, type bellow commands in shell.
-
-1. `$ php -a`
-2. `php> require 'php-utils.php';`
-3. `php> echoln(is_odd(1) ? 'true' : 'false'); // output "true" with line break!`
+```bash
+$ php -a
+php> require 'php-utils.php';
+php> echoln(is_odd(1) ? 'true' : 'false');
+true
+```
 
 ### You got ready to use *php-utils*!
 If you want to know each function, see below pages.
