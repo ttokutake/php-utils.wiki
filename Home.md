@@ -42,9 +42,9 @@ After install above packages and move to the cloned directory, type bellow comma
 
 ### You got ready to use *php-utils*!
 If you want to know each function, see below pages.
-- [[functions-of-error.inc]]
-- string.inc (Under construction)
-- debug.inc (Under construction)
-- general.inc (Under construction)
-- array.inc (Under construction)
-- array_of_array.inc (Under construction)
+- [[error.inc]]
+- [[string.inc]]
+- [[debug.inc]]
+- [[general.inc]]
+- [[array.inc]]
+- [[array_of_array.inc]]
