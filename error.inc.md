@@ -58,34 +58,42 @@ function set_error_report($exclude_notice = false)
 ### ensure_int
 
 `ensure_int(mixed &$var, string $subject)`
+* `integer` version of [ensure_bool](#ensure_bool)
 
 ### ensure_float
 
 `ensure_float(mixed &$var, string $subject)`
+* `float` version of [ensure_bool](#ensure_bool)
 
 ### ensure_numeric
 
 `ensure_numeric(mixed &$var, string $subject)`
+* `numeric` version of [ensure_bool](#ensure_bool)
 
 ### ensure_string
 
 `ensure_string(mixed &$var, string $subject)`
+* `string` version of [ensure_bool](#ensure_bool)
 
 ### ensure_scalar
 
 `ensure_scalar(mixed &$var, string $subject)`
+* `scalar` version of [ensure_bool](#ensure_bool)
 
 ### ensure_resource
 
 `ensure_resource(mixed &$var, string $subject)`
+* `resource` version of [ensure_bool](#ensure_bool)
 
 ### ensure_array
 
 `ensure_array(mixed &$var, string $subject)`
+* `array` version of [ensure_bool](#ensure_bool)
 
 ### ensure_callable
 
 `ensure_callable(mixed &$var, string $subject)`
+* `callable` version of [ensure_bool](#ensure_bool)
 
 ### ensure_non_null
 
