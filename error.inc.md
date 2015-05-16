@@ -19,7 +19,24 @@
 
 ### ensure
 
+Example
+```php
+function concatenate($former, $latter)
+{
+   ensure(is_int($former) || is_string($former), '$former must be "int" or "string"');
+   ensure(is_int($latter) || is_string($latter), '$latter must be "int" or "string"');
+
+   return $former . $latter;
+}
+```
+
 ### plague
+
+Example
+```php
+$file = 'example.txt';
+$resource = fopen($file, 'r') or plague("Fialed to open the file! [file name: $file]");
+```
 
 ### ensure_bool
 
