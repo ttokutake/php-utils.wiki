@@ -1,12 +1,45 @@
 * [ensure(bool $bool, string $message)](#ensure)
 * [plague(string $message)](#plague)
-* [error_message(string $message, int $added_depth = 0)](#error_message)
-* [variable_violation_message(string $subject, string $expected, string $actual)](#variable_violation_message)
+* [ensure_bool(mixed &$var, string $subject)](#ensure_bool)
+* [ensure_int(mixed &$var, string $subject)](#ensure_int)
+* [ensure_float(mixed &$var, string $subject)](#ensure_float)
+* [ensure_numeric(mixed &$var, string $subject)](#ensure_numeric)
+* [ensure_string(mixed &$var, string $subject)](#ensure_string)
+* [ensure_scalar(mixed &$var, string $subject)](#ensure_scalar)
+* [ensure_resource(mixed &$var, string $subject)](#ensure_resource)
+* [ensure_array(mixed &$var, string $subject)](#ensure_array)
+* [ensure_callable(mixed &$var, string $subject)](#ensure_callable)
+* [ensure_non_null(mixed &$var, string $subject)](#ensure_non_null)
+* [ensure_non_empty(mixed &$var, string $subject)](#ensure_non_empty)
+* [ensure_positive_int(mixed &$var, string $subject)](#ensure_positive_int)
+* [ensure_non_negative_int(mixed &$var, string $subject)](#ensure_non_negative_int)
 
 ### ensure
 
 ### plague
 
-### error_message
+### ensure_bool
 
-### variable_violation_message
+### ensure_int
+
+### ensure_float
+
+### ensure_numeric
+
+### ensure_string
+
+### ensure_scalar
+
+### ensure_resource
+
+### ensure_array
+
+### ensure_callable
+
+### ensure_non_null
+
+### ensure_non_empty
+
+### ensure_positive_int
+
+### ensure_non_negative_int
