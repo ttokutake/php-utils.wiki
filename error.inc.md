@@ -44,6 +44,16 @@ $handler = fopen($file, 'r') or plague("\"$file\" probably doesn't exist!");
 ### ensure_bool
 
 `ensure_bool(mixed &$var, string $subject)`
+* Throw the `DomainException` with the error message which has `$subject` as its subject if `$var` is not `boolean`.
+* Example:
+```php
+function set_error_report($exclude_notice = false)
+{
+   ensure_bool($exclude_notice, 'The 1st argument');
+
+   error_reporting(E_ALL & ~($exclude_notice ? E_NOTICE : 0));
+}
+```
 
 ### ensure_int
 
