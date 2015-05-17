@@ -58,7 +58,19 @@ var_dump(to_type(new Exception(''))); // => Exception (That is class name!)
 
 `to_string(mixed $var)`
 * Return the string which expresses `$var` as `string`.
+* Notice: In case `NULL` or `unknown type`, equal to [to_type()](#to_type)
 * Example:
 ```php
-under construction
+var_dump(to_string(true)             ); // => true
+var_dump(to_string(false)            ); // => false
+var_dump(to_string(1)                ); // => 1
+var_dump(to_string(1.0)              ); // => 1.0
+var_dump(to_string('string')         ); // => string
+var_dump(to_string([ ])              ); // => []
+var_dump(to_string([1])              ); // => array
+var_dump(to_string(new Exception(''))); // => object of Exception
+
+# After run below line, 'to_string.txt' file is created!
+var_dump(to_string(fopen('to_string.txt'))); // => resource <stream> #1
+# There is some possibility of Resource ID not equal to "1")
 ```
