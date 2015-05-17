@@ -71,6 +71,6 @@ var_dump(to_string([1])              ); // => array
 var_dump(to_string(new Exception(''))); // => object of Exception
 
 # After run below line, 'to_string.txt' file is created!
-var_dump(to_string(fopen('to_string.txt'))); // => resource <stream> #1
+var_dump(to_string(fopen('to_string.txt', 'w'))); // => resource <stream> #1
 # There is some possibility of Resource ID not equal to "1")
 ```
