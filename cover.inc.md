@@ -24,10 +24,32 @@ under construction
 * Return `$var` if `$var` is `integer`, otherwise `0`.
 * Example:
 ```php
+under construction
 ```
 
 ### wrap_if_string
 
+`wrap_if_string(mixed $var)`
+* Return `'"' . $var . '"'` if `$var` is `string`, otherwise `$var`.
+* Example:
+```php
+under construction
+```
+
 ### to_type
 
+`to_type(mixed $var)`
+* Return the type of `$var`'s value.
+* Example:
+```php
+under construction
+```
+
 ### to_string
+
+`to_string(mixed $var)`
+* Return the string which expresses `$var` as `string`.
+* Example:
+```php
+under construction
+```
