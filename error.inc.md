@@ -50,6 +50,19 @@ $handler = fopen($file, 'r') or plague("\"$file\" probably doesn't exist!");
 ### append_debug_info
 
 `append_debug_info(string $message, int $added_depth = 0)`
+* Return the `$message` with debug information.
+* Notice: This function calls `debug_backtrace()`. `$added_depth` indicates the added depth for the stack trace.
+* Example:
+```php
+function filter(array $array, $closure)
+{
+   if (!(is_null($closure) || is_callable($closure))) {
+      throw new LogicException(append_debug_info('$closure must be "null" or an object of "Closure"'));
+   }
+   return array_values(array_filter($array, $closure));
+}
+* Result: wait
+```
 
 ### variable_violation_message
 
