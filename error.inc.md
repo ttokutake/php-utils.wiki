@@ -52,24 +52,58 @@ $handler = fopen($file, 'r') or plague("\"$file\" probably doesn't exist!");
 `append_debug_info(string $message, int $added_depth = 0)`
 * Return the `$message` with debug information.
 * Notice: This function calls `debug_backtrace()`. `$added_depth` indicates the added depth for the stack trace.
-* Example:
+* Example: **example.php**
 ```php
+<?php
+
+require PATH_TO_PHP_UTILS . 'php-utils.php';
+
+function square($int)
+{
+   var_dump(append_debug_info('type of \$int: ' . gettype($int)));
+   return $int * $int;
+}
+
+square(1);
+square('1');
+```
+* Result:
+```bash
+php example.php
+string(94) "square(): type of $int: integer [FILE: example.php, LINE: 11]"
+string(93) "square(): type of $int: string [FILE: example.php, LINE: 12]"
+```
+
+### variable_violation_message
+
+`variable_violation_message(string $subject, string $expected, string $actual, int $added_depth = 0)`
+* Return the violation message for the variable.
+* Notice This function calls [append_debug_info()](#append_debug_info). `$added_depth` indicates the added depth for the stack trace.
+* Example: **example.php**
+```php
+<?php
+
+require PATH_TO_PHP_UTILS . 'php-utils.php';
+
 function filter(array $array, $closure)
 {
    if (!(is_null($closure) || is_callable($closure))) {
-      throw new LogicException(append_debug_info('$closure must be "null" or an object of "Closure"'));
+      throw new LogicException(variable_violation_message('$closure', '"null" or an object of "Closure"', gettype($closure)));
    }
    return array_values(array_filter($array, $closure));
 }
 
 filter([1, 2, 3], 'is_three'); // is_three() isn't defined!
 ```
-* Result: `append_debug_info()` returns the string equal to `filter(): $closure must be "null" or an object of "Closure" [FILE: <file calling filter()>, LINE: <line calling filter()>]`.
-`<>` shows a **placeholder**.
-
-### variable_violation_message
-
-`variable_violation_message(string $subject, string $expected, string $actual, int $added_depth = 0)`
+* Result:
+```bash
+$ php example.php
+PHP Fatal error:  Uncaught exception 'LogicException' with message 'filter(): $closure must be "null" or an object of "Closure", actually string [FILE: example.php, LINE: 13]' in example.php:8
+Stack trace:
+#0 example.php(13): filter(Array, 'is_three')
+#1 {main}
+  thrown in example.php on line 8
+```
 
 ### ensure_bool
 
