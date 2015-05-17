@@ -64,7 +64,7 @@ function filter(array $array, $closure)
 
 filter([1, 2, 3], 'is_three'); // is_three() isn't defined!
 ```
-* Result: `append_debug_info()` returns `"filter(): $closure must be "null" or an object of "Closure" [FILE: <file calling filter()>, LINE: <line calling filter()>]"`.
+* Result: `append_debug_info()` returns the string equal to `filter(): $closure must be "null" or an object of "Closure" [FILE: <file calling filter()>, LINE: <line calling filter()>]`.
 `<>` shows a **placeholder**.
 
 ### variable_violation_message
