@@ -2,6 +2,8 @@
 
 * [ensure](#ensure)
 * [plague](#plague)
+* [append_debug_info](#append_debug_info)
+* [variable_violation_message](#variable_fiolation_message)
 * [ensure_bool](#ensure_bool)
 * [ensure_int](#ensure_int)
 * [ensure_float](#ensure_float)
@@ -44,6 +46,14 @@ function concatenate($key, $value)
 $file    = 'example.txt';
 $handler = fopen($file, 'r') or plague("\"$file\" probably doesn't exist!");
 ```
+
+### append_debug_info
+
+`append_debug_info(string $message, int $added_depth = 0)`
+
+### variable_violation_message
+
+`variable_violation_message(string $subject, string $expected, string $actual, int $added_depth = 0)`
 
 ### ensure_bool
 
