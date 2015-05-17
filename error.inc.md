@@ -69,7 +69,7 @@ square('1');
 ```
 * Result:
 ```bash
-php example.php
+$ php example.php
 string(94) "square(): type of $int: integer [FILE: example.php, LINE: 11]"
 string(93) "square(): type of $int: string [FILE: example.php, LINE: 12]"
 ```
