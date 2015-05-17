@@ -3,7 +3,7 @@
 * [ensure](#ensure)
 * [plague](#plague)
 * [append_debug_info](#append_debug_info)
-* [variable_violation_message](#variable_fiolation_message)
+* [variable_violation_message](#variable_violation_message)
 * [ensure_bool](#ensure_bool)
 * [ensure_int](#ensure_int)
 * [ensure_float](#ensure_float)
