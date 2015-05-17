@@ -46,6 +46,7 @@ true
 
 ### You got ready to use *php-utils*!
 If you want to know each function, see below pages.
+- [[cover.inc]]
 - [[error.inc]]
 - [[string.inc]]
 - [[debug.inc]]
