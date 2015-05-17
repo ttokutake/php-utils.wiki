@@ -45,9 +45,13 @@ var_dump(wrap_if_string(10000000)); // => 10000000
 
 `to_type(mixed $var)`
 * Return the type of `$var`'s value.
+* Notice: Excluding `NULL`, `double`, `object` and `unknown type`, equal to `gettype()`.
 * Example:
 ```php
-under construction
+var_dump(to_type(null)             ); // => null
+var_dump(to_type(1.01)             ); // => float
+var_dump(to_type(new Exception(''))); // => Exception (That is class name!)
+# "unknown type" => "unknown"
 ```
 
 ### to_string
