@@ -15,16 +15,20 @@
 * Notice: If both `$var` and `$default` are not `string`, this function returns the empty string.
 * Example:
 ```php
-under construction
+var_dump(string_or_default('string', 'default')); // => string
+var_dump(string_or_default(10000000, 'default')); // => default
+var_dump(string_or_default(10000000, 100000000)); // => (empty string)
 ```
 
 ### force_non_negative_int
 
 `force_non_negative_int(mixed $var)`
-* Return `$var` if `$var` is `integer`, otherwise `0`.
+* Return `$var` if `$var` is `integer` and greater than or equal to `0`, otherwise `0`.
 * Example:
 ```php
-under construction
+var_dump(force_non_negative_int( 0)); // => 0
+var_dump(force_non_negative_int(-1)); // => 0
+var_dump(force_non_negative_int('')); // => 0
 ```
 
 ### wrap_if_string
@@ -33,7 +37,8 @@ under construction
 * Return `'"' . $var . '"'` if `$var` is `string`, otherwise `$var`.
 * Example:
 ```php
-under construction
+var_dump(wrap_if_string('string')); // => "string"
+var_dump(wrap_if_string(10000000)); // => 10000000
 ```
 
 ### to_type
