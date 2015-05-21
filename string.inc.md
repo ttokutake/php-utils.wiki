@@ -32,8 +32,8 @@ var_dump(wrap('regex', '/')); // => /regex/
 * Return the string wrapped by html tags.
 * Example:
 ```php
-var_dump(wrap_by_tag('hello, world!', 'p'        )); // => <p>hello, world!</p>
-var_dump(wrap_by_tag('hello, world!', 'p', 'main')); // => <p class="main">hello, world!</p>
+var_dump(wrap_by_tag('hello, world!', 'p'        )); // => '<p>hello, world!</p>'
+var_dump(wrap_by_tag('hello, world!', 'p', 'main')); // => '<p class="main">hello, world!</p>'
 ```
 
 ### follow_join
@@ -95,7 +95,7 @@ var_dump(match_any($haystack, ['devil', 'god'  ])); // => false
 * Return the string whose first matching part is replaced by `$replace`.
 * Example:
 ```php
-var_dump('hay', 'yo', 'hay! hay! hay!'); // => yo! hay! hay!
+var_dump('hay', 'yo', 'hay! hay! hay!'); // => "yo! hay! hay!"
 ```
 
 ### split_at
@@ -105,9 +105,9 @@ var_dump('hay', 'yo', 'hay! hay! hay!'); // => yo! hay! hay!
 * Notice: If `$at` is negative, ifs absolute value specifies the position counted from the end.
 * Example:
 ```php
-var_dump('blur',  0); // => ['', 'blur']
-var_dump('blur',  1); // => ['b', 'lur']
-var_dump('blur', -1); // => ['blu', 'r']
+var_dump('blur',  0); // => ["", "blur"]
+var_dump('blur',  1); // => ["b", "lur"]
+var_dump('blur', -1); // => ["blu", "r"]
 ```
 
 ### mb_str_split
@@ -123,11 +123,29 @@ var_dump('hello', 2); // => ["he", "ll", "o"]
 ### is_blank
 
 `is_blank(string $string)`
+* Judge if `$string` consists of the blank characters.
+* Notice: Recommend to use this function under **UTF-8**.
+* Example:
+```php
+var_dump("\t  \n"); // => true
+```
 
 ### mb_trim
 
 `mb_trim(string $string)`
+* Return the string removed the blank characters of the both ends.
+* Notice: Recommend to use this function under **UTF-8**.
+* Example:
+```php
+var_dump(mb_trim("  echo 'hello';\n")); // => "echo 'hello';"
+```
 
 ### have_mb_char
 
 `have_mb_char(string $string)`
+* Judge if `$string` has the multibyte character.
+* Example:
+```php
+var_dump(have_mb_char('日本語' )); // => true
+var_dump(have_mb_char('English')); // => false
+```
