@@ -6,7 +6,7 @@
 * [set_jp_encoding](#set_jp_encoding)
 * [start_with](#start_with)
 * [end_with](#end_with)
-* [match_any](#match_any)
+* [have_any](#have_any)
 * [str_replace_first](#str_replace_first)
 * [split_at](#split_at)
 * [mb_str_split](#mb_str_split)
@@ -78,9 +78,9 @@ var_dump(end_with($haystack, 'world!')); // => true
 var_dump(end_with($haystack, 'hello,')); // => false
 ```
 
-### match_any
+### have_any
 
-`match_any(string $haystack, array $needles)`
+`have_any(string $haystack, array $needles)`
 * Judge if `$haystack` includes any of `$needles`.
 * Example:
 ```php
