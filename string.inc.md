@@ -57,26 +57,68 @@ var_dump(follow_join(PHP_EOL, ['one', 'two', 'three']));
 ### start_with
 
 `start_with(string $haystack, string $needle)`
+* Judge if `$haystack` starts with `$needle`.
+* Notice: If `$needle` is the empty string, This function always returns `true`.
+* Example:
+```php
+$haystack = 'hello, world!';
+var_dump(start_with($haystack, 'hello')); // => true
+var_dump(start_with($haystack, 'world')); // => false
+```
 
 ### end_with
 
 `end_with(string $haystack, string $needle)`
+* Judge if `$haystack` ends with `$needle`.
+* Notice: If `$needle` is the empty string, This function always returns `true`.
+* Example:
+```php
+$haystack = 'hello, world!';
+var_dump(end_with($haystack, 'world!')); // => true
+var_dump(end_with($haystack, 'hello,')); // => false
+```
 
 ### match_any
 
 `match_any(string $haystack, array $needles)`
+* Judge if `$haystack` includes any of `$needles`.
+* Example:
+```php
+$haystack = 'hello, world!';
+var_dump(match_any($haystack, ['hell' , 'heven'])); // => true
+var_dump(match_any($haystack, ['devil', 'god'  ])); // => false
+```
 
 ### str_replace_first
 
 `str_replace_first(string $search, string $replace, string $subject)`
+* Return the string whose first matching part is replaced by `$replace`.
+* Example:
+```php
+var_dump('hay', 'yo', 'hay! hay! hay!'); // => yo! hay! hay!
+```
 
 ### split_at
 
 `split_at(string $string, int $at)`
+* Return the pair of strings split at the position of `$at`.
+* Notice: If `$at` is negative, ifs absolute value specifies the position counted from the end.
+* Example:
+```php
+var_dump('blur',  0); // => ['', 'blur']
+var_dump('blur',  1); // => ['b', 'lur']
+var_dump('blur', -1); // => ['blu', 'r']
+```
 
 ### mb_str_split
 
 `mb_str_split(string $string, int $width = 1)`
+* Return the array of strings split in `$width`.
+* Example:
+```php
+var_dump('hello', 1); // => ["h", "e", "l", "l", "o"]
+var_dump('hello', 2); // => ["he", "ll", "o"]
+```
 
 ### is_blank
 
