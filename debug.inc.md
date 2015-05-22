@@ -48,14 +48,26 @@ echo pretty(['one' => 1, 'two' => 2, 'three' => 3], '-');
 ### var_detail
 
 `var_detail(mixed $var)`
+* Return `var_export($var, true)`.
 
 ### print_detail
 
 `print_detail(mixed $var)`
+* Return `print_r($var, true)`.
 
 ### html_friendly
 
 `html_friendly(string $string, bool $comment_out = true)`
+* Return the string which wrapped by "\<pre\>" tags.
+* Example:
+```php
+echo html_friendly('with the comment out');
+// => <!--<pre>
+//    with the comment out</pre>-->
+echo html_friendly('without the comment out', false);
+// => <pre>
+//    without the comment out</pre>
+```
 
 ### hf_echoln
 
