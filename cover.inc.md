@@ -10,7 +10,7 @@
 
 ### string_or_default
 
-`string_or_default(mixed $var, string $default)`
+`string string_or_default(mixed $var, string $default)`
 * Return `$var` if `$var` is `string`, otherwise `$default`.
 * Notice: If both `$var` and `$default` are not `string`, this function returns the empty string.
 * Example:
@@ -22,7 +22,7 @@ var_dump(string_or_default(10000000, 100000000)); // => (empty string)
 
 ### force_non_negative_int
 
-`force_non_negative_int(mixed $var)`
+`int force_non_negative_int(mixed $var)`
 * Return `$var` if `$var` is `integer` and greater than or equal to `0`, otherwise `0`.
 * Example:
 ```php
@@ -33,7 +33,7 @@ var_dump(force_non_negative_int('')); // => 0
 
 ### wrap_if_string
 
-`wrap_if_string(mixed $var)`
+`mixed wrap_if_string(mixed $var)`
 * Return `'"' . $var . '"'` if `$var` is `string`, otherwise `$var`.
 * Example:
 ```php
@@ -43,7 +43,7 @@ var_dump(wrap_if_string(10000000)); // => 10000000
 
 ### to_type
 
-`to_type(mixed $var)`
+`string to_type(mixed $var)`
 * Return the type of `$var`'s value.
 * Notice: Excluding `NULL`, `double`, `object` and `unknown type`, equal to `gettype()`.
 * Example:
@@ -56,7 +56,7 @@ var_dump(to_type(new Exception(''))); // => Exception (That is class name!)
 
 ### to_string
 
-`to_string(mixed $var)`
+`string to_string(mixed $var)`
 * Return the string which expresses `$var` as `string`.
 * Notice: In case `NULL` or `unknown type`, equal to [to_type()](#to_type)
 * Example:
