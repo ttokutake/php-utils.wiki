@@ -16,14 +16,34 @@
 ### withln
 
 `withln(mixed $var)`
+* Return the string stringified from `$var` with a line break.
+* Example:
+```php
+echo withln(1.0); // => 1.0
+```
 
 ### echoln
 
 `echoln(mixed $var)`
+* Output `withln($var)`.
+* Example:
+```php
+echoln(null); // => null
+```
 
 ### pretty
 
 `pretty(mixed $var, string $row_prefix = '')`
+* Return the pretty string for `$var`.
+* Example:
+```php
+echo pretty(['one' => 1, 'two' => 2, 'three' => 3], '-');
+// => - [
+//    -    'one'   => 1,
+//    -    'two'   => 2,
+//    -    'three' => 3,
+//    - ]
+```
 
 ### var_detail
 
