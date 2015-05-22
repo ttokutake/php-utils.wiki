@@ -25,7 +25,7 @@ echo withln(1.0); // => 1.0
 ### echoln
 
 `echoln(mixed $var)`
-* Output `withln($var)`.
+* Output `[withln](#withln)($var)`.
 * Example:
 ```php
 echoln(null); // => null
@@ -72,6 +72,14 @@ echo html_friendly('without the comment out', false);
 ### hf_echoln
 
 `hf_echoln(mixed $var, bool $comment_out = true)`
+* Output `[html_friendly](#html_friendly)([withln](#withln)($var), $comment_out)`.
+* Example:
+```php
+hf_echoln('with comment out');
+// => <!--<pre>
+//    with comment out
+//    </pre>-->
+```
 
 ### hf_pretty
 
