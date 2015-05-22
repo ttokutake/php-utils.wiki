@@ -9,7 +9,7 @@
 * [hf_echoln](#hf_echoln)
 * [hf_pretty](#hf_pretty)
 * [hf_var_export](#hf_var_export)
-* [hf_var_print_r](#hf_var_print_r)
+* [hf_print_r](#hf_print_r)
 
 ## Details
 
@@ -84,11 +84,14 @@ hf_echoln('with comment out');
 ### hf_pretty
 
 `hf_pretty(mixed $var, bool $comment_out = true)`
+* Output [html_friendly](#html_friendly)([pretty(`$var`)](#pretty), `$comment_out`).
 
 ### hf_var_export
 
 `hf_var_export(mixed $var, bool $comment_out = true)`
+* Output [html_friendly](#html_friendly)([var_detail(`$var`)](#var_detail), `$comment_out`).
 
-### hf_var_print_r
+### hf_print_r
 
 `hf_print_r(mixed $var, bool $comment_out = true)`
+* Output [html_friendly](#html_friendly)([print_detail(`$var`)](#print_detail), `$comment_out`).
