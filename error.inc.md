@@ -185,6 +185,13 @@ function set_error_report($exclude_notice = false)
 ### ensure_between
 
 `void ensure_between(mixed &$var, mixed $min, mixed $max, string $subject)`
+- Throw `DomainException` with the error message which has `$subject` as its subject if `$var` is greater than or equal to `$min` and less than or equal to `$max`.
+- Example:
+```php
+$min = 0;
+$max = 5;
+ensure_between($_POST['review'], $min, $max, 'The review value');
+```
 
 ### ensure_in_array
 
