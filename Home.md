@@ -39,9 +39,15 @@ $ sudo apt-get install php5-cli php5-readline
 After install above packages and move to the cloned directory, type bellow commands in shell.
 ```bash
 $ php -a
-php> require 'php-utils.php';
-php> echoln(is_odd(1) ? 'true' : 'false');
-true
+php > require 'php-utils.php';
+php > echoln(create_path([__DIR__, 'dir', 'folder']));
+```
+Above commands result in
+```bash
+/path/to/php-utils/dir/folder/ # UNIX
+```
+```bash
+\path\to\php-utils\dir\folder\ # DOS
 ```
 
 ### You got ready to use *php-utils*!
