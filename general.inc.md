@@ -87,3 +87,12 @@ var_dump(decremental_range(0, -2)); // => [0, -1, -2]
 ### reverse_closure
 
 `Closure reverse_closure(Closure $closure, int $argc = 1)`
+- Return `Closure` of the negation for `$closure`.
+- Example:
+```php
+$not_int = reverse_closure('is_int');
+var_dump($not_int(1.0)); // => true
+
+$not_in_array = reverse_closure('in_array', 2);
+var_dump($not_in_array(0, [1, 2, 3])); // => true
+```
