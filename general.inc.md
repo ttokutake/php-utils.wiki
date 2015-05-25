@@ -24,26 +24,65 @@ require_relative('..' . DIRECTORY_SEPARATOR . 'library.php');
 ### in_z
 
 `bool in_z(mixed $num)`
+- Judge if `$num` is in integer numbers.
+- Example:
+```php
+var_dump(in_z('2.0000')); // => true
+var_dump(in_z('2.0001')); // => false
+```
 
 ### is_odd
 
 `bool is_odd(mixed $num)`
+- Judge if `$num` is odd.
+- Example:
+```php
+var_dump(is_odd('1.0000')); // => true
+var_dump(is_odd('2.0000')); // => false
+```
 
 ### is_even
 
 `bool is_even(mixed $num)`
+- Judge if `$num` is even.
+- Example:
+```php
+var_dump(is_even('2.0000')); // => true
+var_dump(is_even('1.0000')); // => false
+```
 
 ### between
 
 `bool between(mixed $var, mixed $min, mixed $max)`
+- Judge if `$var` is in the range between `$min` and `$max`.
+- Example:
+```php
+var_dump(between(0, -1, 1)); // => true
+var_dump(between(0,  1, 2)); // => false
+var_dump(between('2015-03-01', '2015-02-29', '2015-03-31')); // => true
+```
 
 ### incremental_range
 
 `array incremental_range(int $first, int $last)`
+- Return the incrementally sequel integer values from `$first` to `$last`.
+- Example:
+```php
+var_dump(incremental_range(0, -1)); // => []
+var_dump(incremental_range(0,  0)); // => [0]
+var_dump(incremental_range(0,  2)); // => [0, 1, 2]
+```
 
 ### decremental_range
 
 `array decremental_range(int $first, int $last)`
+- Return the decrementally sequel integer values from `$first` to `$last`.
+- Example:
+```php
+var_dump(decremental_range(0,  1)); // => []
+var_dump(decremental_range(0,  0)); // => [0]
+var_dump(decremental_range(0, -2)); // => [0, -1, -2]
+```
 
 ### reverse_closure
 
