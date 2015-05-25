@@ -18,7 +18,7 @@
 - Notice: Excluding not to create gloval variables, enable to use as same as `require_once __DIR__ . DIRECTORY_SEPARATOR . $file`.
 - Example:
 ```php
-require_relative('..' . DIRECTORY_SEPARATOR . 'library.php');
+require_relative(create_path('..', 'path', 'to', 'file.php'));
 ```
 
 ### in_z
