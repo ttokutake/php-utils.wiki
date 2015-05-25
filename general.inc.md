@@ -23,14 +23,28 @@ require_relative('..' . DIRECTORY_SEPARATOR . 'library.php');
 
 ### in_z
 
+`bool in_z(mixed $num)`
+
 ### is_odd
+
+`bool is_odd(mixed $num)`
 
 ### is_even
 
+`bool is_even(mixed $num)`
+
 ### between
+
+`bool between(mixed $var, mixed $min, mixed $max)`
 
 ### incremental_range
 
+`array incremental_range(int $first, int $last)`
+
 ### decremental_range
 
+`array decremental_range(int $first, int $last)`
+
 ### reverse_closure
+
+`Closure reverse_closure(Closure $closure, int $argc = 1)`
