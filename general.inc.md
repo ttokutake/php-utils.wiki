@@ -14,7 +14,7 @@
 ### require_relative
 
 `void require_relative(string $file)`
-- Call `$file` from the position of the script using this function.
+- Load `$file` from the position of the script using this function.
 - Notice: Excluding not to create gloval variables, enable to use as same as `require_once __DIR__ . DIRECTORY_SEPARATOR . $file`.
 - Example:
 ```php
