@@ -37,35 +37,133 @@
 ## Details
 
 ### is_seq
+
+`bool is_seq(array $array)`
+
 ### to_seq
+
+`array to_seq(array $array)`
+
 ### seq_filter
+
+`array seq_filter(array $array, Closure $closure)`
+
 ### assoc_map
+
+`array assoc_map(array $array, Closure $closure)`
+
 ### assoc_reduce
+
+`mixed assoc_reduce(array $array, Closure $closure, mixed $initial)`
+
 ### assoc_filter
+
+`array assoc_filter(array $array, Closure $closure)`
+
 ### array_set
+
+`array rray_set(array $array, mixed $key, mixed $value)`
+
 ### array_unset
+
+`array array_unset(array $array, mixed $key)`
+
 ### array_hat
+
+`array array_hat(array $array, mixed $hat)`
+
 ### array_shoe
+
+`array array_shoe(array $array, mixed $shoe)`
+
 ### array_get
+
+`mixed array_get(array &$array, mixed $key)`
+
 ### array_get_or_else
+
+`mixed array_get_or_else(array &$array, mixed $key, mixed $default)`
+
 ### array_get_non_null
+
+`mixed array_get_non_null(array &$array, mixed $key, mixed $default)`
+
 ### array_get_non_empty
+
+`mixed array_get_non_empty(array &$array, mixed $key, mixed $default)`
+
 ### array_filter_not
+
+`array array_filter_not(array $array, Closure $closure = null)`
+
 ### array_flat
+
+`array array_flat(array $array)`
+
 ### array_zip
+
+`array array_zip(array $first, array $second, ...)`
+
 ### array_head
+
+`mixed array_head(array $array)`
+
 ### array_tail
+
+`mixed array_tail(array $array)`
+
 ### array_behead
+
+`array array_behead(array $array)`
+
 ### array_init
+
+`array array_init(array $array)`
+
 ### array_last
+
+`mixed array_last(array $array)`
+
 ### array_depeditate
+
+`array array_depeditate(array $array)`
+
 ### array_take
+
+`array array_take(array $array, int $num)`
+
 ### array_take_right
+
+`array array_take_right(array $array, int $num)`
+
 ### array_drop
+
+`array_drop(array $array, int $num)`
+
 ### array_drop_right
+
+`array_drop_right(array $array, int $num)`
+
 ### array_split
+
+`array array_split(array $array, int $offset)`
+
 ### array_exist
+
+`bool array_exist(array $array, Closure $closure)`
+
 ### array_for_all
+
+`bool array_for_all(array $array, Closure $closure)`
+
 ### array_find
+
+`mixed array_find(array $array, Closure $closure)`
+
 ### array_partition
+
+`array array_partition(array $array, Closure $closure)`
+
 ### array_slide
+
+`array array_slide(array $array, int $size, int $step = 1)`
