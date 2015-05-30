@@ -36,8 +36,8 @@ var_dump(aoa_set([], ['VAIO Z', 'spec', 'cpu'], 'Core i7-5557U 3.10 GHz'));
 - Return the array unset the value at `key1 => [key2 => ...]`.
 - Example:
 ```php
-$array = ['db' => ['primary' => 0, 'secondary' => 1]];
-var_dump(aoa_unset($array, ['test', 'secondary'])); // => ['db' => ['primary' => 0]]
+$array = ['db' => ['primary' => 1, 'secondary' => 2]];
+var_dump(aoa_unset($array, ['test', 'secondary'])); // => ['db' => ['primary' => 1]]
 ```
 
 ### aoa_collect
