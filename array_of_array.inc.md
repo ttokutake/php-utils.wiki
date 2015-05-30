@@ -44,6 +44,7 @@ var_dump(aoa_unset($array, ['test', 'secondary'])); // => ['db' => ['primary' =>
 
 `array aoa_collect(array $aoa, mixed $key)`
 - Return the array whose element has `$key` as key in `$aoa`.
+- Example:
 ```php
 $array = [
    'main' => [
@@ -61,6 +62,20 @@ var_dump(aoa_collect($array, 'authors')); // => [['A'], ['B', 'C'], ['D']]
 ### aoa_transpose
 
 `array aoa_transpose(array $matrix)`
+- Return the transposed matrix.
+- Example:
+```php
+$matrix = [
+   [1, 2, 3],
+   [4, 5, 6],
+];
+var_dump(aoa_transpose($matrix));
+// => [
+//       [1, 4],
+//       [2, 5],
+//       [3, 6],
+//    ]
+```
 
 ### aoa_values
 
