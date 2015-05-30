@@ -96,7 +96,14 @@ var_dump(aoa_sum($aoa, 'point')); // => 6
 
 ### aoa_sort
 
-`array aoa_sort(array $aoa, mixed $key, int $order = SORT_ASC, int $option = SORT_REGULAR)`
+`array aoa_sort(array $aoa, mixed $key, mixed $order = SORT_ASC, mixed $option = SORT_REGULAR)`
+- Return the array sorted by the values having `$key`.
+- Notice: About `$order` and `$option`, see [the document of array_multisort()](http://php.net/manual/en/function.array-multisort.php).
+- Example:
+```php
+$aoa = [['id' => 0, 'nice' => 15], ['id' => 1, 'nice' => 10]];
+var_dump(aoa_sort($aoa, 'nice')); // => [['id' => 1, 'nice' => 10], ['id' => 0, 'nice' => 15]]
+```
 
 ### aoa_associate
 
