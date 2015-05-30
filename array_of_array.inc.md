@@ -36,8 +36,8 @@ var_dump(aoa_set([], ['VAIO Z', 'spec', 'cpu'], 'Core i7-5557U 3.10 GHz'));
 - Return the array unset the value at `key1 => [key2 => ...]`.
 - Example:
 ```php
-$array = ['db' => ['primary' => 1, 'secondary' => 2]];
-var_dump(aoa_unset($array, ['test', 'secondary'])); // => ['db' => ['primary' => 1]]
+$aoa = ['db' => ['primary' => 1, 'secondary' => 2]];
+var_dump(aoa_unset($aoa, ['test', 'secondary'])); // => ['db' => ['primary' => 1]]
 ```
 
 ### aoa_collect
@@ -46,7 +46,7 @@ var_dump(aoa_unset($array, ['test', 'secondary'])); // => ['db' => ['primary' =>
 - Return the array whose element has `$key` as key in `$aoa`.
 - Example:
 ```php
-$array = [
+$aoa = [
    'main' => [
       'title'   => 'who am i',
       'authors' => ['A']     ,
@@ -56,7 +56,7 @@ $array = [
       ['title' => 'what is it' , 'authors' => ['D'     ]],
    ],
 ];
-var_dump(aoa_collect($array, 'authors')); // => [['A'], ['B', 'C'], ['D']]
+var_dump(aoa_collect($aoa, 'authors')); // => [['A'], ['B', 'C'], ['D']]
 ```
 
 ### aoa_transpose
@@ -80,22 +80,22 @@ var_dump(aoa_transpose($matrix));
 ### aoa_values
 
 `array aoa_values(array $aoa, mixed $key)`
+- Return the array which is the elements having `$key` of the array of the array.
+- Example:
+```php
+$aoa = [['id' => 0, 'name' => 'A'], ['id' => 1, 'name' => 'B']];
+var_dump(aoa_values($aoa, 'id')); // => [0, 1]
+```
 
 ### aoa_sum
 
 `mixed aoa_sum(array $aoa, mixed $key)`
-
-### aoa_map
-
-`array aoa_map(array $aoa, mixed $key, Closure $closure)`
-
-### aoa_reduce
-
-`mixed aoa_reduce(array $aoa, mixed $key, Closure $closure, mixed $initial)`
-
-### aoa_filter
-
-`array aoa_filter(array $aoa, mixed $key, Closure $closure)`
+- Return the sum of elements having `$key` of the array of the array.
+- Example:
+```php
+$aoa = [['id' => 0, 'point' => 2.5], ['id' => 1, 'point' => 3.5]];
+var_dump(aoa_sum($aoa, 'point')); // => 6
+```
 
 ### aoa_sort
 
