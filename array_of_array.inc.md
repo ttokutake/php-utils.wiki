@@ -108,3 +108,9 @@ var_dump(aoa_sort($aoa, 'nice')); // => [['id' => 1, 'nice' => 10], ['id' => 0, 
 ### aoa_associate
 
 `array aoa_associate(array $aoa, mixed $key)`
+- Return the array having the values of `$key` as keys.
+- Example:
+```php
+$aoa = [['id' => 0, 'name' => 'A', 'nice' => 1], ['id' => 1, 'name' => 'B', 'nice' => 15]];
+var_dump(aoa_associate($aoa, 'name')); // => ['A' => ['id' => 0, 'nice' => 1], 'B' => ['id' => 1, 'nice' => 15]]
+```
