@@ -15,13 +15,45 @@
 ## Details
 
 ### aoa_set
+
+`array aoa_set(array $aoa, array $keys, mixed $value)`
+
 ### aoa_unset
+
+`array aoa_unset(array $aoa, array $keys)`
+
 ### aoa_collect
+
+`array aoa_collect(array $aoa, mixed $key)`
+
 ### aoa_transpose
+
+`array aoa_transpose(array $matrix)`
+
 ### aoa_values
+
+`array aoa_values(array $aoa, mixed $key)`
+
 ### aoa_sum
+
+`mixed aoa_sum(array $aoa, mixed $key)`
+
 ### aoa_map
+
+`array aoa_map(array $aoa, mixed $key, Closure $closure)`
+
 ### aoa_reduce
+
+`mixed aoa_reduce(array $aoa, mixed $key, Closure $closure, mixed $initial)`
+
 ### aoa_filter
+
+`array aoa_filter(array $aoa, mixed $key, Closure $closure)`
+
 ### aoa_sort
+
+`array aoa_sort(array $aoa, mixed $key, int $order = SORT_ASC, int $option = SORT_REGULAR)`
+
 ### aoa_associate
+
+`array aoa_associate(array $aoa, mixed $key)`
