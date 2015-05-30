@@ -17,6 +17,18 @@
 ### aoa_set
 
 `array aoa_set(array $aoa, array $keys, mixed $value)`
+- Return the array of the array which is set `$value` at `key1 => [key2 => ...]`.
+- Example:
+```php
+var_dump(aoa_set([], ['VAIO Z', 'spec', 'cpu'], 'Core i7-5557U 3.10 GHz'));
+// => [
+//       'VAIO Z' => [
+//          'spec' => [
+//             'cpu' => 'Core i7-5557U 3.10 GHz',
+//          ]
+//       ]
+//    ]
+```
 
 ### aoa_unset
 
