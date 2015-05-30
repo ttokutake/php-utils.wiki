@@ -43,6 +43,20 @@ var_dump(aoa_unset($array, ['test', 'secondary'])); // => ['db' => ['primary' =>
 ### aoa_collect
 
 `array aoa_collect(array $aoa, mixed $key)`
+- Return the array whose element has `$key` as key in `$aoa`.
+```php
+$array = [
+   'main' => [
+      'title'   => 'who am i',
+      'authors' => ['A']     ,
+   ],
+   'subs' => [
+      ['title' => 'who are you', 'authors' => ['B', 'C']],
+      ['title' => 'what is it' , 'authors' => ['D'     ]],
+   ],
+];
+var_dump(aoa_collect($array, 'authors')); // => [['A'], ['B', 'C'], ['D']]
+```
 
 ### aoa_transpose
 
