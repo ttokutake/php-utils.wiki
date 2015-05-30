@@ -3,6 +3,9 @@
 - [is_seq](#is_seq)
 - [to_seq](#to_seq)
 - [seq_filter](#seq_filter)
+- [assoc_map](#assoc_map)
+- [assoc_reduce](#assoc_reduce)
+- [assoc_filter](#assoc_filter)
 - [array_set](#array_set)
 - [array_unset](#array_unset)
 - [array_hat](#array_hat)
@@ -12,9 +15,6 @@
 - [array_get_non_null](#array_get_non_null)
 - [array_get_non_empty](#array_get_non_empty)
 - [array_filter_not](#array_filter_not)
-- [array_map_with_key](#array_map_with_key)
-- [array_reduce_with_key](#array_reduce_with_key)
-- [array_filter_with_key](#array_filter_with_key)
 - [array_flat](#array_flat)
 - [array_zip](#array_zip)
 - [array_head](#array_head)
@@ -39,6 +39,9 @@
 ### is_seq
 ### to_seq
 ### seq_filter
+### assoc_map
+### assoc_reduce
+### assoc_filter
 ### array_set
 ### array_unset
 ### array_hat
@@ -48,9 +51,6 @@
 ### array_get_non_null
 ### array_get_non_empty
 ### array_filter_not
-### array_map_with_key
-### array_reduce_with_key
-### array_filter_with_key
 ### array_flat
 ### array_zip
 ### array_head
