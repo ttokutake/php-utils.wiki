@@ -272,18 +272,54 @@ var_dump(array_depeditate([1, 2, 3])); // => [[1, 2], 3]
 ### array_take
 
 `array array_take(array $array, int $num)`
+- Return the array whose elements are token from the front of `$array` by `$num`.
+- Notice: `$num` must be non-negative.
+- Example:
+```php
+$array = [1, 2, 3];
+var_dump(array_take($array, 0)); // => []
+var_dump(array_take($array, 1)); // => [1]
+var_dump(array_take($array, 2)); // => [1, 2]
+```
 
 ### array_take_right
 
 `array array_take_right(array $array, int $num)`
+- Return the array whose elements are token from the rear of `$array` by `$num`.
+- Notice: `$num` must be non-negative.
+- Example:
+```php
+$array = [1, 2, 3];
+var_dump(array_take_right($array, 0)); // => []
+var_dump(array_take_right($array, 1)); // => [3]
+var_dump(array_take_right($array, 2)); // => [2, 3]
+```
 
 ### array_drop
 
 `array_drop(array $array, int $num)`
+- Return the array whose elements are dropped from the front of `$array` by `$num`.
+- Notice: `$num` must be non-negative.
+- Example:
+```php
+$array = [1, 2, 3];
+var_dump(array_drop($array, 0)); // => [1, 2, 3]
+var_dump(array_drop($array, 1)); // => [2, 3]
+var_dump(array_drop($array, 2)); // => [3]
+```
 
 ### array_drop_right
 
 `array_drop_right(array $array, int $num)`
+- Return the array whose elements are dropped from the rear of `$array` by `$num`.
+- Notice: `$num` must be non-negative.
+- Example:
+```php
+$array = [1, 2, 3];
+var_dump(array_drop($array, 0)); // => [1, 2, 3]
+var_dump(array_drop($array, 1)); // => [1, 2]
+var_dump(array_drop($array, 2)); // => [1]
+```
 
 ### array_split
 
