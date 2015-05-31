@@ -202,18 +202,39 @@ var_dump(array_flat([[1, 2], 3, 4, [[5], 6]])); // => [1, 2, 3, 4, [5], 6]
 ### array_zip
 
 `array array_zip(array $first, array $second, ...)`
+- Return the array having elements of the combinations of each elements in `$first`, `$second` and more.
+- Notice: the length of result array is the minimum among lengths of `$first`, `$second` and more.
+- Example:
+```php
+var_dump(array_zip([1, 2, 3], [4, 5, 6], [7, 8])); // => [[1, 4, 7], [2, 5, 8]]
+```
 
 ### array_head
 
 `mixed array_head(array $array)`
+- Return the front element of `$array`.
+- Example:
+```php
+var_dump(array_head([1, 2, 3])); // => 1
+```
 
 ### array_tail
 
 `mixed array_tail(array $array)`
+- Return `$array` excluding the front element.
+- Example:
+```php
+var_dump(array_tail([1, 2, 3])); // => [2, 3]
+```
 
 ### array_behead
 
 `array array_behead(array $array)`
+- Return the pair of [array_head()](#array_head) and [array_tail()](#array_tail)
+- Example:
+```php
+var_dump(array_behead([1, 2, 3])); // => [1, [2, 3]]
+```
 
 ### array_init
 
