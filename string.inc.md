@@ -114,6 +114,7 @@ var_dump('blur', -1); // => ["blu", "r"]
 
 `array mb_str_split(string $string, int $width = 1)`
 - Return the array of strings split in `$width`.
+- Notice: `$width` must be positive.
 - Example:
 ```php
 var_dump('hello', 1); // => ["h", "e", "l", "l", "o"]
