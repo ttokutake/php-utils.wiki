@@ -3,9 +3,13 @@
 - [is_seq](#is_seq)
 - [to_seq](#to_seq)
 - [seq_filter](#seq_filter)
+- [seq_exist](#seq_exist)
+- [seq_for_all](#seq_for_all)
 - [assoc_map](#assoc_map)
 - [assoc_reduce](#assoc_reduce)
 - [assoc_filter](#assoc_filter)
+- [assoc_exist](#assoc_exist)
+- [assoc_for_all](#assoc_for_all)
 - [array_set](#array_set)
 - [array_unset](#array_unset)
 - [array_hat](#array_hat)
@@ -28,8 +32,6 @@
 - [array_drop](#array_drop)
 - [array_drop_right](#array_drop_right)
 - [array_split](#array_split)
-- [array_exist](#array_exist)
-- [array_for_all](#array_for_all)
 - [array_find](#array_find)
 - [array_partition](#array_partition)
 - [array_slide](#array_slide)
@@ -65,6 +67,14 @@ var_dump(to_seq(['one' => 1, 'two' => 2, 'three' => 3])); // => [1, 2, 3]
 var_dump(seq_filter([1, 2, 3], function($e) { return $e % 2; })); // => [1, 3]
 ```
 
+### seq_exist
+
+`bool seq_exist(array $array, Closure $closure)`
+
+### seq_for_all
+
+`bool seq_for_all(array $array, Closure $closure)`
+
 ### assoc_map
 
 `array assoc_map(array $array, Closure $closure)`
@@ -94,6 +104,14 @@ var_dump(assoc_map([1, 2, 3], function($c, $k, $v) { return $c + $k * $v; }, 10)
 ```php
 var_dump(assoc_filter([1, 2, 3], function($k, $v) { return ($k * $v) % 3 === 0; })); // => [0, 6]
 ```
+
+### assoc_exist
+
+`bool assoc_exist(array $array, Closure $closure)`
+
+### assoc_for_all
+
+`bool assoc_for_all(array $array, Closure $closure)`
 
 ### array_set
 
@@ -321,18 +339,6 @@ var_dump(array_drop($array, 1)); // => [1, 2]
 var_dump(array_drop($array, 2)); // => [1]
 ```
 
-### array_split
-
-`array array_split(array $array, int $offset)`
-
-### array_exist
-
-`bool array_exist(array $array, Closure $closure)`
-
-### array_for_all
-
-`bool array_for_all(array $array, Closure $closure)`
-
 ### array_find
 
 `mixed array_find(array $array, Closure $closure)`
@@ -340,6 +346,10 @@ var_dump(array_drop($array, 2)); // => [1]
 ### array_partition
 
 `array array_partition(array $array, Closure $closure)`
+
+### array_split
+
+`array array_split(array $array, int $offset)`
 
 ### array_slide
 
