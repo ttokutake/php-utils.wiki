@@ -365,7 +365,20 @@ var_dump(array_slide($array, 2, 2)); // => [[1, 2], [3]]
 ### array_find
 
 `mixed array_find(array $array, Closure $closure)`
+- Return the element of `$array` that `true` first holds for `$closure`.
+- Notice: If there are no element as it is, return `null`.
+- Example:
+```php
+$array = [1, 2, 3];
+var_dump(array_find($array, function($e) { return $e % 2;       })); // => 1
+var_dump(array_find($array, function($e) { return $e % 4 === 0; })); // => null
+```
 
 ### array_partition
 
 `array array_partition(array $array, Closure $closure)`
+- Return the pair of elements. "former" are what `true` holds for `$closure` and "latter" are `false`.
+- Example:
+```php
+var_dump(array_partition([1, 2, 3], function($e) { return $e % 2; })); // => [[1, 3], [2]]
+```
