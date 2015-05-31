@@ -58,6 +58,12 @@ var_dump(to_seq(['one' => 1, 'two' => 2, 'three' => 3])); // => [1, 2, 3]
 ### seq_filter
 
 `array seq_filter(array $array, Closure $closure)`
+- Return the array of the elements that `true` holds for `$closure`.
+- Notice: Indexes of the result array is purely sequencial.
+- Example:
+```php
+var_dump(seq_filter([1, 2, 3], function($e) { return $e % 2; })); // => [1, 3]
+```
 
 ### assoc_map
 
