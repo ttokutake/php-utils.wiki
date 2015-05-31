@@ -196,7 +196,7 @@ var_dump(array_filter_not(['1', 1.1, 1], 'is_int')); // => ['1', 1.1]
 - Return the array reduced by `array_merge()`.
 - Example:
 ```php
-var_dump(array_flat([[1, 2], [3, 4], [[5], 6]])); // => [1, 2, 3, 4, [5], 6]
+var_dump(array_flat([[1, 2], 3, 4, [[5], 6]])); // => [1, 2, 3, 4, [5], 6]
 ```
 
 ### array_zip
