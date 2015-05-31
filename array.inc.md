@@ -68,14 +68,32 @@ var_dump(seq_filter([1, 2, 3], function($e) { return $e % 2; })); // => [1, 3]
 ### assoc_map
 
 `array assoc_map(array $array, Closure $closure)`
+- Return the array which mapped by `$closure`.
+- Notice: `$closure` should be defined as `function($key, $value)`.
+- Example:
+```php
+var_dump(assoc_map([1, 2, 3], function($k, $v) { return $k * $v; })); // => [0, 2, 6]
+```
 
 ### assoc_reduce
 
 `mixed assoc_reduce(array $array, Closure $closure, mixed $initial)`
+- Return the value which reduced by `$closure`.
+- Notice: `$closure` should be defined as `function($carry, $key, $value)`.
+- Example:
+```php
+var_dump(assoc_map([1, 2, 3], function($c, $k, $v) { return $c + $k * $v; }, 10)); // => 18
+```
 
 ### assoc_filter
 
 `array assoc_filter(array $array, Closure $closure)`
+- Return the array of elements that `true` holds for `$closure`.
+- Notice: `$closure` should be `function($key, $value)`.
+- Example:
+```php
+var_dump(assoc_filter([1, 2, 3], function($k, $v) { return ($k * $v) % 3 === 0; })); // => [0, 6]
+```
 
 ### array_set
 
