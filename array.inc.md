@@ -100,8 +100,22 @@ var_dump(assoc_filter([1, 2, 3], function($k, $v) { return ($k * $v) % 3 === 0; 
 ### assoc_exist
 
 `bool assoc_exist(array $array, Closure $closure)`
+- Judge if `$array` has a element that `true` holds for `$closure`.
+- Notice: `$closure` should be `function($key, $value)`.
+- Example:
+```php
+var_dump(assoc_exist([1, 1, 3], function($k, $v) { return $k === $v; })); // => true
+var_dump(assoc_exist([1, 2, 3], function($k, $v) { return $k === $v; })); // => false
+```
 
 ### assoc_for_all
+- Judge if `$array` has only elements that `true` holds for `$closure`.
+- Notice: `$closure` should be `function($key, $value)`.
+- Example:
+```php
+var_dump(assoc_for_all([1, 2, 3], function($k, $v) { return $k + 1 === $v; })); // => true
+var_dump(assoc_for_all([1, 1, 3], function($k, $v) { return $k + 1 === $v; })); // => false
+```
 
 `bool assoc_for_all(array $array, Closure $closure)`
 
