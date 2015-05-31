@@ -31,9 +31,9 @@
 - [array_take_right](#array_take_right)
 - [array_drop](#array_drop)
 - [array_drop_right](#array_drop_right)
-- [array_split](#array_split)
 - [array_find](#array_find)
 - [array_partition](#array_partition)
+- [array_split](#array_split)
 - [array_slide](#array_slide)
 
 ## Details
