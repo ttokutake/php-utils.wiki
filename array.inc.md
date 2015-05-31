@@ -31,10 +31,10 @@
 - [array_take_right](#array_take_right)
 - [array_drop](#array_drop)
 - [array_drop_right](#array_drop_right)
-- [array_find](#array_find)
-- [array_partition](#array_partition)
 - [array_split](#array_split)
 - [array_slide](#array_slide)
+- [array_find](#array_find)
+- [array_partition](#array_partition)
 
 ## Details
 
@@ -339,14 +339,6 @@ var_dump(array_drop($array, 1)); // => [1, 2]
 var_dump(array_drop($array, 2)); // => [1]
 ```
 
-### array_find
-
-`mixed array_find(array $array, Closure $closure)`
-
-### array_partition
-
-`array array_partition(array $array, Closure $closure)`
-
 ### array_split
 
 `array array_split(array $array, int $offset)`
@@ -354,3 +346,11 @@ var_dump(array_drop($array, 2)); // => [1]
 ### array_slide
 
 `array array_slide(array $array, int $size, int $step = 1)`
+
+### array_find
+
+`mixed array_find(array $array, Closure $closure)`
+
+### array_partition
+
+`array array_partition(array $array, Closure $closure)`
