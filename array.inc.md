@@ -184,10 +184,20 @@ var_dump(array_get_non_empty($array, 'key', 2)); // => 2
 ### array_filter_not
 
 `array array_filter_not(array $array, Closure $closure = null)`
+- Return the filtered array whose `$closure` is inverted.
+- Example:
+```php
+var_dump(array_filter_not(['1', 1.1, 1], 'is_int')); // => ['1', 1.1]
+```
 
 ### array_flat
 
 `array array_flat(array $array)`
+- Return the array reduced by `array_merge()`.
+- Example:
+```php
+var_dump(array_flat([[1, 2], [3, 4], [[5], 6]])); // => [1, 2, 3, 4, [5], 6]
+```
 
 ### array_zip
 
