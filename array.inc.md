@@ -134,18 +134,52 @@ var_dump(array_shoe([1], 2)); // => [1, 2]
 ### array_get
 
 `mixed array_get(array &$array, mixed $key)`
+- Return the value at `$key`.
+- Notice: If the value at `$key` does not exist, Return `null`.
+- Example:
+```php
+$array = ['one' => 1];
+var_dump(array_get($array, 'one')); // => 1
+var_dump(array_get($array, 'two')); // => null
+```
 
 ### array_get_or_else
 
 `mixed array_get_or_else(array &$array, mixed $key, mixed $default)`
+- Return the value at `$key`.
+- Notice: If the value at `$key` does not exist, Return `$default`.
+- Example:
+```php
+$array = ['one' => 1];
+var_dump(array_get_or_else($array, 'one', 2)); // => 1
+var_dump(array_get_or_else($array, 'two', 2)); // => 2
+```
 
 ### array_get_non_null
 
 `mixed array_get_non_null(array &$array, mixed $key, mixed $default)`
+- Return the value at `$key`.
+- Notice: If the value at `$key` is `null`, Return `$default`.
+- Example:
+```php
+$array = ['one' => 1, 'two' => null];
+var_dump(array_get_non_null($array, 'one', 2)); // => 1
+var_dump(array_get_non_null($array, 'two', 2)); // => 2
+var_dump(array_get_non_null($array, 'key', 2)); // => 2
+```
 
 ### array_get_non_empty
 
 `mixed array_get_non_empty(array &$array, mixed $key, mixed $default)`
+- Return the value at `$key`.
+- Notice: If the value at `$key` is empty, Return `$default`.
+- Example:
+```php
+$array = ['one' => 1, 'two' => 0];
+var_dump(array_get_non_empty($array, 'one', 2)); // => 1
+var_dump(array_get_non_empty($array, 'two', 2)); // => 2
+var_dump(array_get_non_empty($array, 'key', 2)); // => 2
+```
 
 ### array_filter_not
 
