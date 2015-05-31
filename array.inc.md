@@ -230,7 +230,7 @@ var_dump(array_tail([1, 2, 3])); // => [2, 3]
 ### array_behead
 
 `array array_behead(array $array)`
-- Return the pair of [array_head()](#array_head) and [array_tail()](#array_tail)
+- Return the pair of [array_head()](#array_head) and [array_tail()](#array_tail).
 - Example:
 ```php
 var_dump(array_behead([1, 2, 3])); // => [1, [2, 3]]
@@ -239,14 +239,29 @@ var_dump(array_behead([1, 2, 3])); // => [1, [2, 3]]
 ### array_init
 
 `array array_init(array $array)`
+- Return `$array` excluding the rear element.
+- Example:
+```php
+var_dump(array_init([1, 2, 3])); // => [1, 2]
+```
 
 ### array_last
 
 `mixed array_last(array $array)`
+- Return the rear element of `$array`.
+- Example:
+```php
+var_dump(array_last([1, 2, 3])); // => 3
+```
 
 ### array_depeditate
 
 `array array_depeditate(array $array)`
+- Return the pair of [array_init()](#array_init) and [array_last()](#array_last).
+- Example:
+```php
+var_dump(array_depeditate([1, 2, 3])); // => [[1, 2], 3]
+```
 
 ### array_take
 
