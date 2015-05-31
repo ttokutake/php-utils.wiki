@@ -3,8 +3,6 @@
 - [is_seq](#is_seq)
 - [to_seq](#to_seq)
 - [seq_filter](#seq_filter)
-- [seq_exist](#seq_exist)
-- [seq_for_all](#seq_for_all)
 - [assoc_map](#assoc_map)
 - [assoc_reduce](#assoc_reduce)
 - [assoc_filter](#assoc_filter)
@@ -33,6 +31,8 @@
 - [array_drop_right](#array_drop_right)
 - [array_split](#array_split)
 - [array_slide](#array_slide)
+- [array_exist](#array_exist)
+- [array_for_all](#array_for_all)
 - [array_find](#array_find)
 - [array_partition](#array_partition)
 
@@ -66,14 +66,6 @@ var_dump(to_seq(['one' => 1, 'two' => 2, 'three' => 3])); // => [1, 2, 3]
 ```php
 var_dump(seq_filter([1, 2, 3], function($e) { return $e % 2; })); // => [1, 3]
 ```
-
-### seq_exist
-
-`bool seq_exist(array $array, Closure $closure)`
-
-### seq_for_all
-
-`bool seq_for_all(array $array, Closure $closure)`
 
 ### assoc_map
 
@@ -362,11 +354,33 @@ var_dump(array_slide($array, 2   )); // => [[1, 2], [2, 3]]
 var_dump(array_slide($array, 2, 2)); // => [[1, 2], [3]]
 ```
 
+### array_exist
+
+`bool array_exist(array $array, Closure $closure)`
+- Judge if `$array` has a element that `true` holds for `$closure`.
+- Example:
+```php
+$array = [1, 2, 3];
+var_dump(array_exist($array, function($e) { return $e % 2;       })); // => true
+var_dump(array_exist($array, function($e) { return $e % 4 === 0; })); // => false
+```
+
+### array_for_all
+
+`bool array_for_all(array $array, Closure $closure)`
+- Judge if `$array` has only elements that `true` holds for `$closure`.
+- Example:
+```php
+$array = [1, 2, 3];
+var_dump(array_for_all($array, 'is_int'                       )); // => true
+var_dump(array_for_all($array, function($e) { return $e % 2; })); // => false
+```
+
 ### array_find
 
 `mixed array_find(array $array, Closure $closure)`
 - Return the element of `$array` that `true` first holds for `$closure`.
-- Notice: If there are no element as it is, return `null`.
+- Notice: If there are no element that `true` holds, return `null`.
 - Example:
 ```php
 $array = [1, 2, 3];
