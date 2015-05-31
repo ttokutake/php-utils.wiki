@@ -39,10 +39,21 @@
 ### is_seq
 
 `bool is_seq(array $array)`
+- Judge if `$array` is the purely sequencial array.
+- Example:
+```php
+var_dump(is_seq([1, 2, 3])               ); // => true
+var_dump(is_seq([1 => 1, 2 => 2, 3 => 3])); // => false
+```
 
 ### to_seq
 
 `array to_seq(array $array)`
+- The alias of `array_values()`.
+- Example:
+```php
+var_dump(to_seq(['one' => 1, 'two' => 2, 'three' => 3])); // => [1, 2, 3]
+```
 
 ### seq_filter
 
