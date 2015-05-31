@@ -98,10 +98,20 @@ var_dump(assoc_filter([1, 2, 3], function($k, $v) { return ($k * $v) % 3 === 0; 
 ### array_set
 
 `array rray_set(array $array, mixed $key, mixed $value)`
+- Return the array set `$value` at `$key`.
+- Example:
+```php
+var_dump(array_set([], 'one', 1)); // => ['one' => 1]
+```
 
 ### array_unset
 
 `array array_unset(array $array, mixed $key)`
+- Return the array unset the value at `$key`.
+- Example:
+```php
+var_dump(array_unset(['one' => 1], 'one')); // => []
+```
 
 ### array_hat
 
