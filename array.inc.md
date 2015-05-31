@@ -135,7 +135,7 @@ var_dump(array_shoe([1], 2)); // => [1, 2]
 
 `mixed array_get(array &$array, mixed $key)`
 - Return the value at `$key`.
-- Notice: If the value at `$key` does not exist, Return `null`.
+- Notice: If the value at `$key` does not exist, return `null`.
 - Example:
 ```php
 $array = ['one' => 1];
@@ -147,7 +147,7 @@ var_dump(array_get($array, 'two')); // => null
 
 `mixed array_get_or_else(array &$array, mixed $key, mixed $default)`
 - Return the value at `$key`.
-- Notice: If the value at `$key` does not exist, Return `$default`.
+- Notice: If the value at `$key` does not exist, return `$default`.
 - Example:
 ```php
 $array = ['one' => 1];
@@ -159,7 +159,7 @@ var_dump(array_get_or_else($array, 'two', 2)); // => 2
 
 `mixed array_get_non_null(array &$array, mixed $key, mixed $default)`
 - Return the value at `$key`.
-- Notice: If the value at `$key` is `null`, Return `$default`.
+- Notice: If the value at `$key` is `null`, return `$default`.
 - Example:
 ```php
 $array = ['one' => 1, 'two' => null];
@@ -172,7 +172,7 @@ var_dump(array_get_non_null($array, 'key', 2)); // => 2
 
 `mixed array_get_non_empty(array &$array, mixed $key, mixed $default)`
 - Return the value at `$key`.
-- Notice: If the value at `$key` is empty, Return `$default`.
+- Notice: If the value at `$key` is empty, return `$default`.
 - Example:
 ```php
 $array = ['one' => 1, 'two' => 0];
@@ -213,6 +213,7 @@ var_dump(array_zip([1, 2, 3], [4, 5, 6], [7, 8])); // => [[1, 4, 7], [2, 5, 8]]
 
 `mixed array_head(array $array)`
 - Return the front element of `$array`.
+- Notice: If `$array` is empty, throw `DomainException`.
 - Example:
 ```php
 var_dump(array_head([1, 2, 3])); // => 1
@@ -222,6 +223,7 @@ var_dump(array_head([1, 2, 3])); // => 1
 
 `mixed array_tail(array $array)`
 - Return `$array` excluding the front element.
+- Notice: If `$array` is empty, throw `DomainException`.
 - Example:
 ```php
 var_dump(array_tail([1, 2, 3])); // => [2, 3]
@@ -231,6 +233,7 @@ var_dump(array_tail([1, 2, 3])); // => [2, 3]
 
 `array array_behead(array $array)`
 - Return the pair of [array_head()](#array_head) and [array_tail()](#array_tail).
+- Notice: If `$array` is empty, throw `DomainException`.
 - Example:
 ```php
 var_dump(array_behead([1, 2, 3])); // => [1, [2, 3]]
@@ -240,6 +243,7 @@ var_dump(array_behead([1, 2, 3])); // => [1, [2, 3]]
 
 `array array_init(array $array)`
 - Return `$array` excluding the rear element.
+- Notice: If `$array` is empty, throw `DomainException`.
 - Example:
 ```php
 var_dump(array_init([1, 2, 3])); // => [1, 2]
@@ -249,6 +253,7 @@ var_dump(array_init([1, 2, 3])); // => [1, 2]
 
 `mixed array_last(array $array)`
 - Return the rear element of `$array`.
+- Notice: If `$array` is empty, throw `DomainException`.
 - Example:
 ```php
 var_dump(array_last([1, 2, 3])); // => 3
@@ -258,6 +263,7 @@ var_dump(array_last([1, 2, 3])); // => 3
 
 `array array_depeditate(array $array)`
 - Return the pair of [array_init()](#array_init) and [array_last()](#array_last).
+- Notice: If `$array` is empty, throw `DomainException`.
 - Example:
 ```php
 var_dump(array_depeditate([1, 2, 3])); // => [[1, 2], 3]
