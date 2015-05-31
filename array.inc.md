@@ -116,10 +116,20 @@ var_dump(array_unset(['one' => 1], 'one')); // => []
 ### array_hat
 
 `array array_hat(array $array, mixed $hat)`
+- Return the array which added `$hat` in the front.
+- Example:
+```php
+var_dump(array_hat([1], 0)); // => [0, 1]
+```
 
 ### array_shoe
 
 `array array_shoe(array $array, mixed $shoe)`
+- Return the array whicch added `$shoe` in the rear.
+- Example:
+```php
+var_dump(array_shoe([1], 2)); // => [1, 2]
+```
 
 ### array_get
 
