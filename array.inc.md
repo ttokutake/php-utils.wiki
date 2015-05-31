@@ -342,10 +342,25 @@ var_dump(array_drop($array, 2)); // => [1]
 ### array_split
 
 `array array_split(array $array, int $offset)`
+- Return the pair of arrays split at `$offset`.
+- Example:
+```php
+$array = [1, 2, 3];
+var_dump(array_split($array,  0)); // => [[]    , [1, 2, 3]]
+var_dump(array_split($array,  1)); // => [[1]   , [2, 3]   ]
+var_dump(array_split($array, -1)); // => [[1, 2], [3]      ]
+```
 
 ### array_slide
 
 `array array_slide(array $array, int $size, int $step = 1)`
+- Return the arrays slided by `$step` with the `$size` width.
+- Example:
+```php
+$array = [1, 2, 3];
+var_dump(array_slide($array, 2   )); // => [[1, 2], [2, 3]]
+var_dump(array_slide($array, 2, 2)); // => [[1, 2], [3]]
+```
 
 ### array_find
 
