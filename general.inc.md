@@ -64,8 +64,9 @@ var_dump(between('2015-03-01', '2015-02-29', '2015-03-31')); // => true
 
 ### incremental_range
 
-`array incremental_range(int $first, int $last, int $step)`
+`array incremental_range(int $first, int $last, int $step = 1)`
 - Return the incrementally sequel integer values from `$first` to `$last`.
+- Notice: If `$step` is not positive integer, throw DomainException.
 - Example:
 ```php
 var_dump(incremental_range(0, -1)); // => []
@@ -78,8 +79,9 @@ var_dump(incremental_range(0, 2, 3)); // => [0]
 
 ### decremental_range
 
-`array decremental_range(int $first, int $last)`
+`array decremental_range(int $first, int $last, int $step = 1)`
 - Return the decrementally sequel integer values from `$first` to `$last`.
+- Notice: If `$step` is not positive integer, throw DomainException.
 - Example:
 ```php
 var_dump(decremental_range(0,  1)); // => []
